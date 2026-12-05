@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bladetec Soluções | Consultoria Estratégica & Tecnologia para Negócios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        bladePetrol: '#0F4C5C',     /* Azul Petróleo Principal */
+                        bladePetrolDark: '#09313B', /* Azul Petróleo Escuro */
+                        bladePetrolLight: '#E6F2F5',/* Azul Petróleo Suave */
+                        bladeBlack: '#111827',      /* Preto Corporativo */
+                        bladeGray: '#F3F4F6',       /* Cinza Claro */
+                        bladeSlate: '#374151',      /* Cinza Escuro */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-bladeBlack font-sans antialiased">
+
+    <!-- NAVBAR FIXA BLADETEC -->
+    <nav class="bg-bladeBlack/95 backdrop-blur-md text-white sticky top-0 z-50 border-b border-bladePetrol/60 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="https://raw.githubusercontent.com/projetos-bladetec/logotipo/3a7e4b7d6b817fe546da50889034f6b5efaba44c/logo.png" 
+                     alt="Logotipo Bladetec Soluções" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/48x48/0F4C5C/FFFFFF?text=B';"
+                     class="h-10 md:h-12 w-auto object-contain rounded-lg transition-transform duration-300 group-hover:scale-105">
+                <div>
+                    <span class="font-black text-xl md:text-2xl tracking-tight text-white">BLADETEC<span class="text-bladePetrol">.</span></span>
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-semibold">Consultoria & Desenvolvimento</span>
+                </div>
+            </a>
+
+            <!-- Links Desktop -->
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="#como-ajudamos" class="hover:text-white transition">Como Ajudamos</a>
+                <a href="#planos" class="hover:text-white transition">Planos de Consultoria</a>
+                <a href="#ferramentas" class="hover:text-white transition">Nossas Plataformas</a>
+                <a href="#diagnostico-rapido" class="hover:text-white transition">Teste Rápido</a>
+            </div>
+
+            <!-- Botão CTA Header -->
+            <a href="https://wa.me/5521985732158?text=Ol%C3%A1%2C%20vim%20pelo%20Portf%C3%B3lio%20da%20Bladetec%20e%20gostaria%20de%20agendar%20meu%20diagn%C3%B3stico%20estrat%C3%A9gico." target="_blank" class="bg-bladePetrol hover:bg-bladePetrolDark text-white text-xs md:text-sm font-bold px-4 py-2.5 rounded-xl transition shadow-md flex items-center gap-2 border border-white/15">
+                <i class="fab fa-whatsapp text-base"></i>
+                <span class="hidden sm:inline">Falar com Consultor</span>
+                <span class="sm:hidden">Contato</span>
+            </a>
+        </div>
+
+        <!-- Barra de Atalhos Rápidos Exclusiva para Celular (Mobile-First) -->
+        <div class="md:hidden border-t border-gray-800 bg-bladeBlack/90 px-4 py-2.5 flex items-center gap-4 overflow-x-auto text-xs font-semibold text-gray-300 whitespace-nowrap">
+            <a href="#como-ajudamos" class="hover:text-cyan-300 transition flex items-center gap-1"><i class="fas fa-hands-helping text-bladePetrol"></i> Como Ajudamos</a>
+            <span class="text-gray-700">•</span>
+            <a href="#planos" class="hover:text-cyan-300 transition flex items-center gap-1"><i class="fas fa-tags text-bladePetrol"></i> 3 Planos</a>
+            <span class="text-gray-700">•</span>
+            <a href="#ferramentas" class="hover:text-cyan-300 transition flex items-center gap-1"><i class="fas fa-laptop-code text-bladePetrol"></i> Plataformas</a>
+            <span class="text-gray-700">•</span>
+            <a href="#diagnostico-rapido" class="hover:text-cyan-300 transition flex items-center gap-1"><i class="fas fa-stethoscope text-bladePetrol"></i> Auto-Diagnóstico</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (PROPOSTA DE VALOR) -->
+    <header class="bg-bladeBlack text-white relative overflow-hidden border-b-4 border-bladePetrol">
+        <!-- Elemento decorativo -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-bladePetrol blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-72 h-72 rounded-full bg-bladePetrol blur-3xl"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 py-14 md:py-24 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-bladePetrol/30 border border-bladePetrol text-gray-200 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Projeto Piloto • Prospecção Oficial
+                </div>
+                
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
+                    Tiramos a gestão da sua cabeça e transformamos seu negócio em uma <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-teal-200">máquina de lucro.</span>
+                </h1>
+                
+                <p class="text-gray-300 text-base md:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    Consultoria estratégica sem palavras difíceis, somada a ferramentas digitais prontas para você controlar seu caixa, precificar com segurança e atrair clientes todos os dias.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                    <a href="#planos" class="bg-bladePetrol hover:bg-bladePetrolDark text-white font-bold px-7 py-4 rounded-xl shadow-lg transition text-sm md:text-base flex items-center justify-center gap-2 border border-white/20">
+                        <i class="fas fa-rocket"></i> Conhecer os 3 Planos
+                    </a>
+                    <a href="#diagnostico-rapido" class="bg-gray-800 hover:bg-gray-700 text-white font-bold px-7 py-4 rounded-xl transition text-sm md:text-base flex items-center justify-center gap-2 border border-gray-700">
+                        <i class="fas fa-stethoscope text-cyan-400"></i> Fazer Auto-Diagnóstico
+                    </a>
+                </div>
+
+                <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-gray-400 font-medium">
+                    <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-bladePetrol"></i> Desde 2016 no mercado</span>
+                    <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-bladePetrol"></i> Linguagem simples e prática</span>
+                    <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-bladePetrol"></i> Sistemas próprios inclusos</span>
+                </div>
+            </div>
+
+            <!-- Card Visual de Destaque -->
+            <div class="lg:col-span-5">
+                <div class="bg-gray-900/90 border border-gray-700 p-6 md:p-8 rounded-2xl shadow-2xl space-y-5">
+                    <div class="flex items-center justify-between border-b border-gray-800 pb-4">
+                        <div>
+                            <p class="text-xs text-gray-400 uppercase font-bold tracking-wider">Método Bladetec</p>
+                            <h3 class="text-lg font-black text-white">Do Diagnóstico ao Resultado</h3>
+                        </div>
+                        <div class="bg-bladePetrol p-3 rounded-xl text-white">
+                            <i class="fas fa-chart-line text-xl"></i>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start gap-3 bg-gray-800/60 p-3.5 rounded-xl border border-gray-700/70">
+                            <span class="bg-bladePetrol text-white font-black w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 text-xs">01</span>
+                            <div>
+                                <p class="font-bold text-white">Raio-X Completo</p>
+                                <p class="text-xs text-gray-400 mt-0.5">Mapeamos custos ocultos, concorrência local e oportunidades de venda rápida.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-gray-800/60 p-3.5 rounded-xl border border-gray-700/70">
+                            <span class="bg-bladePetrol text-white font-black w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 text-xs">02</span>
+                            <div>
+                                <p class="font-bold text-white">Plano de Ação de 90 Dias</p>
+                                <p class="text-xs text-gray-400 mt-0.5">Tarefas semanais mastigadas para organizar equipe, atendimento e estoque.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-gray-800/60 p-3.5 rounded-xl border border-gray-700/70">
+                            <span class="bg-bladePetrol text-white font-black w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 text-xs">03</span>
+                            <div>
+                                <p class="font-bold text-white">Entrega de Ferramentas Digitais</p>
+                                <p class="text-xs text-gray-400 mt-0.5">Você recebe painéis, calculadoras de preço, Canvas e links profissionais prontos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO 1: COMO A BLADETEC PODE AJUDAR VOCÊ -->
+    <section id="como-ajudamos" class="py-14 md:py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-bladePetrol font-extrabold text-xs uppercase tracking-widest bg-bladePetrolLight px-3.5 py-1.5 rounded-full">A Engrenagem que Faltava</span>
+            <h2 class="text-2xl md:text-4xl font-black text-bladeBlack mt-3">Onde a Bladetec transforma o seu dia a dia?</h2>
+            <p class="text-gray-600 text-sm md:text-base mt-3 leading-relaxed">
+                Sabemos que o pequeno empreendedor trabalha duro na operação, mas muitas vezes vê o mês acabar sem saber para onde foi o dinheiro. Nós resolvemos os 4 maiores gargalos do seu negócio:
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Pilar 1 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-bladePetrol transition group">
+                <div class="w-12 h-12 rounded-xl bg-bladePetrolLight text-bladePetrol flex items-center justify-center text-xl mb-4 group-hover:bg-bladePetrol group-hover:text-white transition">
+                    <i class="fas fa-wallet"></i>
+                </div>
+                <h3 class="font-bold text-lg text-bladeBlack mb-2">Fim da Mistura PF x PJ</h3>
+                <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                    Ajudamos você a separar o dinheiro de casa do caixa da empresa, descobrindo seu <strong>Ponto de Equilíbrio</strong> (quanto precisa vender só para pagar as contas).
+                </p>
+            </div>
+
+            <!-- Pilar 2 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-bladePetrol transition group">
+                <div class="w-12 h-12 rounded-xl bg-bladePetrolLight text-bladePetrol flex items-center justify-center text-xl mb-4 group-hover:bg-bladePetrol group-hover:text-white transition">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3 class="font-bold text-lg text-bladeBlack mb-2">Precificação Sem Chute</h3>
+                <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                    Criamos calculadoras sob medida para seu produto ou serviço, garantindo que taxas, embalagens e entregas não comam o seu lucro.
+                </p>
+            </div>
+
+            <!-- Pilar 3 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-bladePetrol transition group">
+                <div class="w-12 h-12 rounded-xl bg-bladePetrolLight text-bladePetrol flex items-center justify-center text-xl mb-4 group-hover:bg-bladePetrol group-hover:text-white transition">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <h3 class="font-bold text-lg text-bladeBlack mb-2">Captação & Vitrine Digital</h3>
+                <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                    Mapeamos seus concorrentes na sua região e montamos roteiros de vendas no WhatsApp, parcerias locais e páginas de Bio com QR Code.
+                </p>
+            </div>
+
+            <!-- Pilar 4 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-bladePetrol transition group">
+                <div class="w-12 h-12 rounded-xl bg-bladePetrolLight text-bladePetrol flex items-center justify-center text-xl mb-4 group-hover:bg-bladePetrol group-hover:text-white transition">
+                    <i class="fas fa-sitemap"></i>
+                </div>
+                <h3 class="font-bold text-lg text-bladeBlack mb-2">Processos & Equipe</h3>
+                <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                    Documentamos quem faz o quê e entregamos seu <strong>Canvas de Negócio Interativo</strong> para a empresa funcionar mesmo sem você olhar tudo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: OS 3 PLANOS DE CONSULTORIA BÁSICA -->
+    <section id="planos" class="py-14 md:py-20 bg-bladeGray border-y border-gray-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-white font-extrabold text-xs uppercase tracking-widest bg-bladePetrol px-3.5 py-1.5 rounded-full">Modelos de Contratação</span>
+                <h2 class="text-2xl md:text-4xl font-black text-bladeBlack mt-3">Escolha o Plano Ideal para o Momento da Sua Empresa</h2>
+                <p class="text-gray-600 text-sm md:text-base mt-3 leading-relaxed">
+                    Planos acessíveis, diretos ao ponto e pensados para caber no orçamento de quem está começando ou quer destravar o crescimento agora.
+                </p>
+            </div>
+
+            <!-- DESTAQUE: DIAGNÓSTICO ESTRATÉGICO AVULSO VS GRATUITO -->
+            <div class="bg-white rounded-2xl shadow-md border-2 border-bladePetrol/40 p-6 md:p-8 mb-12 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="space-y-2 text-center lg:text-left max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-bladePetrolLight text-bladePetrol text-xs font-black px-3 py-1 rounded-full uppercase">
+                        <i class="fas fa-clipboard-check"></i> Primeiro Passo • Raio-X do Negócio
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-black text-bladeBlack">
+                        Diagnóstico Estratégico Completo: <span class="text-bladePetrol">R$ 49,90</span> <span class="text-sm font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200 ml-1">GRÁTIS na adesão de qualquer plano</span>
+                    </h3>
+                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                        Só precisa de um norte claro agora? Preencha nosso formulário oficial de diagnóstico e receba seu painel personalizado por apenas <strong>R$ 49,90</strong>. Se decidir assinar qualquer um dos planos abaixo, o diagnóstico sai <strong>100% gratuito</strong>!
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto flex-shrink-0">
+                    <a href="https://forms.gle/8CGgw4kvXLyRYz3Y9" target="_blank" class="bg-bladePetrol hover:bg-bladePetrolDark text-white font-bold px-6 py-3.5 rounded-xl transition shadow-md text-center text-xs md:text-sm flex items-center justify-center gap-2">
+                        <i class="fas fa-file-alt"></i> Preencher Formulário de Diagnóstico
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- PLANO 1: BÁSICO -->
+                <div class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 md:p-8 flex flex-col justify-between hover:shadow-xl transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-gray-100 text-bladeSlate text-xs font-extrabold px-3 py-1 rounded-full uppercase">Plano Básico</span>
+                            <i class="fas fa-compass text-bladePetrol text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black text-bladeBlack">Básico</h3>
+                        <p class="text-xs text-gray-500 mt-1 mb-5">Ideal para organizar a casa, estruturar rotinas e dar os primeiros passos no digital.</p>
+
+                        <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-6">
+                            <p class="text-xs text-gray-500 uppercase font-bold">Investimento Mensal</p>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-sm font-bold text-gray-600">R$</span>
+                                <span class="text-3xl md:text-4xl font-black text-bladePetrol">29,90</span>
+                                <span class="text-xs text-gray-500 font-medium">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Diagnóstico Estratégico Gratuito:</strong> Raio-X completo do seu negócio sem custo adicional.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>1 Reunião de Alinhamento por Semana:</strong> Acompanhamento direto para tirar dúvidas e validar metas.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Auxílio no Desenvolvimento de Processos:</strong> Organização do dia a dia operacional e financeiro.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Projetos de Marketing Digital:</strong> Direcionamento prático para divulgar e atrair clientes locais.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <a href="https://forms.gle/8CGgw4kvXLyRYz3Y9" target="_blank" class="w-full bg-bladeBlack hover:bg-gray-800 text-white font-bold py-3.5 px-4 rounded-xl transition text-center text-sm flex items-center justify-center gap-2 shadow-md">
+                            <i class="fas fa-rocket"></i> Aderir Plano Básico + Diagnóstico Grátis
+                        </a>
+                        <a href="https://wa.me/5521985732158?text=Ol%C3%A1%20Bladetec!%20Quero%20aderir%20ao%20*Plano%20B%C3%A1sico%20(R%24%2029%2C90)*%20com%20diagn%C3%B3stico%20gratuito." target="_blank" class="w-full bg-gray-100 hover:bg-gray-200 text-bladeBlack font-bold py-2.5 px-4 rounded-xl transition text-center text-xs flex items-center justify-center gap-1.5">
+                            <i class="fab fa-whatsapp text-emerald-600 text-sm"></i> Tirar Dúvidas no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PLANO 2: PRO (MAIS ESCOLHIDO) -->
+                <div class="bg-bladeBlack text-white rounded-2xl shadow-2xl border-2 border-bladePetrol p-6 md:p-8 flex flex-col justify-between relative mt-3 lg:mt-0 transform lg:-translate-y-2">
+                    <div class="absolute -top-3.5 right-6 bg-bladePetrol text-white text-[11px] font-black px-3.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-white/20">
+                        Mais Escolhido
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-bladePetrol/40 text-cyan-200 text-xs font-extrabold px-3 py-1 rounded-full uppercase border border-bladePetrol">Plano Pro</span>
+                            <i class="fas fa-rocket text-cyan-300 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black text-white">Pro</h3>
+                        <p class="text-xs text-gray-400 mt-1 mb-5">Presença digital profissional no ar com site próprio, QR Codes e acompanhamento intensivo.</p>
+
+                        <div class="bg-gray-900 p-4 rounded-xl border border-gray-700 mb-6">
+                            <p class="text-xs text-gray-400 uppercase font-bold">Investimento Mensal</p>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-sm font-bold text-gray-400">R$</span>
+                                <span class="text-3xl md:text-4xl font-black text-cyan-300">79,90</span>
+                                <span class="text-xs text-gray-400 font-medium">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-200 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-cyan-400 mt-1 flex-shrink-0"></i>
+                                <span><strong>Tudo do Plano Básico incluso</strong> (Diagnóstico gratuito, processos e projetos de marketing).</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-cyan-400 mt-1 flex-shrink-0"></i>
+                                <span><strong>Site Online para Divulgação:</strong> Página web profissional publicada para apresentar seus produtos/serviços.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-cyan-400 mt-1 flex-shrink-0"></i>
+                                <span><strong>Acesso Completo ao BladeLink:</strong> Crie páginas de Bio promocionais, cartões digitais e QR Codes dinâmicos.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-cyan-400 mt-1 flex-shrink-0"></i>
+                                <span><strong>2 Encontros de Alinhamento Semanais:</strong> Acompanhamento próximo duas vezes por semana para acelerar resultados.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <a href="https://forms.gle/8CGgw4kvXLyRYz3Y9" target="_blank" class="w-full bg-bladePetrol hover:bg-bladePetrolDark text-white font-bold py-3.5 px-4 rounded-xl transition text-center text-sm flex items-center justify-center gap-2 shadow-lg border border-white/20">
+                            <i class="fas fa-rocket"></i> Aderir Plano Pro + Diagnóstico Grátis
+                        </a>
+                        <a href="https://wa.me/5521985732158?text=Ol%C3%A1%20Bladetec!%20Quero%20aderir%20ao%20*Plano%20Pro%20(R%24%2079%2C90)*%20com%20site%20e%20BladeLink." target="_blank" class="w-full bg-gray-800 hover:bg-gray-700 text-gray-200 font-bold py-2.5 px-4 rounded-xl transition text-center text-xs flex items-center justify-center gap-1.5 border border-gray-700">
+                            <i class="fab fa-whatsapp text-cyan-400 text-sm"></i> Tirar Dúvidas no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PLANO 3: PRIME -->
+                <div class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 md:p-8 flex flex-col justify-between hover:shadow-xl transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-gray-100 text-bladeSlate text-xs font-extrabold px-3 py-1 rounded-full uppercase">Plano Prime</span>
+                            <i class="fas fa-crown text-bladePetrol text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black text-bladeBlack">Prime</h3>
+                        <p class="text-xs text-gray-500 mt-1 mb-5">Estrutura completa de vendas online com loja virtual própria e painel administrativo.</p>
+
+                        <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-6">
+                            <p class="text-xs text-gray-500 uppercase font-bold">Investimento Mensal</p>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-sm font-bold text-gray-600">R$</span>
+                                <span class="text-3xl md:text-4xl font-black text-bladePetrol">99,90</span>
+                                <span class="text-xs text-gray-500 font-medium">/mês</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Todos os benefícios anteriores inclusos</strong> (Diagnóstico grátis, 2 reuniões semanais, Site e BladeLink).</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Loja Online Completa:</strong> Catálogo virtual pronto para receber pedidos 24 horas por dia pelo celular ou computador.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-bladePetrol mt-1 flex-shrink-0"></i>
+                                <span><strong>Controle e Gestão no Modo Administrador:</strong> Cadastre produtos, altere preços, gerencie estoque e acompanhe pedidos com autonomia total.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <a href="https://forms.gle/8CGgw4kvXLyRYz3Y9" target="_blank" class="w-full bg-bladeBlack hover:bg-gray-800 text-white font-bold py-3.5 px-4 rounded-xl transition text-center text-sm flex items-center justify-center gap-2 shadow-md">
+                            <i class="fas fa-crown text-cyan-300"></i> Aderir Plano Prime + Diagnóstico Grátis
+                        </a>
+                        <a href="https://wa.me/5521985732158?text=Ol%C3%A1%20Bladetec!%20Quero%20aderir%20ao%20*Plano%20Prime%20(R%24%2099%2C90)*%20com%20Loja%20Online%20e%20Modo%20Administrador." target="_blank" class="w-full bg-gray-100 hover:bg-gray-200 text-bladeBlack font-bold py-2.5 px-4 rounded-xl transition text-center text-xs flex items-center justify-center gap-1.5">
+                            <i class="fab fa-whatsapp text-emerald-600 text-sm"></i> Tirar Dúvidas no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: VITRINE DO ECOSSISTEMA DE PLATAFORMAS BLADETEC -->
+    <section id="ferramentas" class="py-14 md:py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-bladePetrol font-extrabold text-xs uppercase tracking-widest bg-bladePetrolLight px-3.5 py-1.5 rounded-full">Tecnologia Própria</span>
+            <h2 class="text-2xl md:text-4xl font-black text-bladeBlack mt-3">Não entregamos só conselhos. Entregamos as ferramentas.</h2>
+            <p class="text-gray-600 text-sm md:text-base mt-3 leading-relaxed">
+                Ao contratar a consultoria da Bladetec, você ganha acesso ao nosso ecossistema de aplicativos web desenvolvidos especialmente para simplificar a vida do empreendedor.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- App 1: Painel Gestão Fácil -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:border-bladePetrol transition">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="bg-bladePetrol text-white p-3 rounded-xl">
+                            <i class="fas fa-chart-pie text-xl"></i>
+                        </div>
+                        <span class="bg-bladePetrolLight text-bladePetrol text-[11px] font-black px-2.5 py-1 rounded-full">Gestão Empresarial (PJ)</span>
+                    </div>
+                    <h3 class="text-xl font-black text-bladeBlack mb-2">Painel Gestão Fácil</h3>
+                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-4">
+                        O cockpit financeiro da sua empresa. Lance entradas e saídas, controle contas fixas, acompanhe projetos e gere orçamentos profissionais em PDF pelo celular em segundos.
+                    </p>
+                </div>
+                <a href="https://painelgestaofacil.web.app/" target="_blank" class="text-bladePetrol hover:text-bladePetrolDark font-bold text-xs md:text-sm flex items-center gap-2 pt-3 border-t border-gray-100">
+                    Acessar Plataforma <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+
+            <!-- App 2: BladeLink -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:border-bladePetrol transition">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="bg-bladeBlack text-white p-3 rounded-xl">
+                            <i class="fas fa-qrcode text-xl"></i>
+                        </div>
+                        <span class="bg-gray-100 text-bladeSlate text-[11px] font-black px-2.5 py-1 rounded-full">Divulgação & QR Codes</span>
+                    </div>
+                    <h3 class="text-xl font-black text-bladeBlack mb-2">BladeLink</h3>
+                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-4">
+                        Organize toda a sua divulgação digital. Crie páginas de Bio profissionais com preços promocionais para Instagram, cartões digitais e QR Codes para serem lidos pela câmera do celular em flyers e balcões.
+                    </p>
+                </div>
+                <a href="https://bladelink-33740.web.app/dashboard/links.html" target="_blank" class="text-bladePetrol hover:text-bladePetrolDark font-bold text-xs md:text-sm flex items-center gap-2 pt-3 border-t border-gray-100">
+                    Conhecer o BladeLink <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+
+            <!-- App 3: TáNaLista! -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex flex-col justify-between hover:border-bladePetrol transition">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="bg-bladePetrol text-white p-3 rounded-xl">
+                            <i class="fas fa-shopping-basket text-xl"></i>
+                        </div>
+                        <span class="bg-bladePetrolLight text-bladePetrol text-[11px] font-black px-2.5 py-1 rounded-full">Controle Pessoal (PF)</span>
+                    </div>
+                    <h3 class="text-xl font-black text-bladeBlack mb-2">TáNaLista!</h3>
+                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-4">
+                        Para você nunca mais misturar o dinheiro de casa com o da empresa. Controle compras de supermercado em tempo real, contas domésticas e descubra seu verdadeiro saldo livre no mês.
+                    </p>
+                </div>
+                <a href="https://tanalista-bladetec.web.app/" target="_blank" class="text-bladePetrol hover:text-bladePetrolDark font-bold text-xs md:text-sm flex items-center gap-2 pt-3 border-t border-gray-100">
+                    Conhecer o TáNaLista! <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: SIMULADOR INTERATIVO DE AUTO-DIAGNÓSTICO -->
+    <section id="diagnostico-rapido" class="py-14 md:py-20 bg-bladeBlack text-white border-t-4 border-bladePetrol">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <span class="text-cyan-300 font-extrabold text-xs uppercase tracking-widest bg-bladePetrol/40 border border-bladePetrol px-3.5 py-1.5 rounded-full">Ferramenta Interativa</span>
+                <h2 class="text-2xl md:text-3xl font-black mt-3">Qual é o seu maior desafio hoje?</h2>
+                <p class="text-gray-400 text-sm mt-2">Selecione uma opção abaixo para ver a recomendação imediata da nossa consultoria:</p>
+            </div>
+
+            <div class="bg-gray-900 border border-gray-700 p-6 md:p-8 rounded-2xl shadow-2xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                    <button onclick="selecionarDesafio('caixa')" id="btn-desafio-caixa" class="desafio-btn text-left p-4 rounded-xl border border-gray-700 bg-gray-800 hover:border-bladePetrol transition flex items-center gap-3">
+                        <i class="fas fa-coins text-cyan-400 text-lg"></i>
+                        <span class="text-xs md:text-sm font-bold">Vendo bem, mas não vejo a cor do lucro no fim do mês.</span>
+                    </button>
+
+                    <button onclick="selecionarDesafio('clientes')" id="btn-desafio-clientes" class="desafio-btn text-left p-4 rounded-xl border border-gray-700 bg-gray-800 hover:border-bladePetrol transition flex items-center gap-3">
+                        <i class="fas fa-users text-cyan-400 text-lg"></i>
+                        <span class="text-xs md:text-sm font-bold">Preciso atrair mais clientes e vender todos os dias.</span>
+                    </button>
+
+                    <button onclick="selecionarDesafio('organizacao')" id="btn-desafio-organizacao" class="desafio-btn text-left p-4 rounded-xl border border-gray-700 bg-gray-800 hover:border-bladePetrol transition flex items-center gap-3">
+                        <i class="fas fa-tasks text-cyan-400 text-lg"></i>
+                        <span class="text-xs md:text-sm font-bold">Está tudo na minha cabeça e não consigo delegar.</span>
+                    </button>
+
+                    <button onclick="selecionarDesafio('comecar')" id="btn-desafio-comecar" class="desafio-btn text-left p-4 rounded-xl border border-gray-700 bg-gray-800 hover:border-bladePetrol transition flex items-center gap-3">
+                        <i class="fas fa-seedling text-cyan-400 text-lg"></i>
+                        <span class="text-xs md:text-sm font-bold">Estou começando agora e tenho medo de investir errado.</span>
+                    </button>
+                </div>
+
+                <!-- Caixa de Resposta Dinâmica -->
+                <div id="resposta-diagnostico" class="bg-bladePetrol/20 border border-bladePetrol rounded-xl p-5 md:p-6 transition-all">
+                    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                        <div class="space-y-2">
+                            <span id="diag-badge" class="bg-bladePetrol text-white text-[10px] font-black px-2.5 py-1 rounded uppercase">Recomendação Bladetec</span>
+                            <h3 id="diag-titulo" class="text-lg md:text-xl font-black text-white">Clique em um dos desafios acima para simular</h3>
+                            <p id="diag-texto" class="text-xs md:text-sm text-gray-300 leading-relaxed">
+                                Nosso sistema vai cruzar sua dor atual com o plano de consultoria e a ferramenta tecnológica mais indicada para resolver seu problema agora.
+                            </p>
+                        </div>
+                        <a id="diag-cta" href="https://wa.me/5521985732158?text=Ol%C3%A1%20Bladetec!%20Fiz%20o%20teste%20no%20portf%C3%B3lio%20e%20quero%20falar%20com%20um%20consultor." target="_blank" class="bg-bladePetrol hover:bg-bladePetrolDark text-white font-bold px-5 py-3 rounded-xl text-xs md:text-sm whitespace-nowrap transition shadow-md flex items-center gap-2 border border-white/20">
+                            <i class="fab fa-whatsapp text-base"></i> Iniciar Atendimento
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ OFICIAL BLADETEC -->
+    <footer class="bg-bladeBlack text-white py-10 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-black text-2xl tracking-tight text-white">BLADETEC<span class="text-bladePetrol">.</span></p>
+                <p class="text-xs text-gray-300 font-semibold mt-1">BLADETEC SOLUÇÕES - CONSULTORIA E DESENVOLVIMENTO 2016</p>
+                <p class="text-xs text-gray-400 mt-1">WhatsApp: 219857-32158 - E-mail: comercial@bladetec.online - comercial.bladetec@gmail.com</p>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/5521985732158" target="_blank" class="bg-gray-800 hover:bg-bladePetrol text-white p-3.5 rounded-xl transition border border-gray-700" title="WhatsApp Comercial">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                </a>
+                <a href="mailto:comercial@bladetec.online" class="bg-gray-800 hover:bg-bladePetrol text-white p-3.5 rounded-xl transition border border-gray-700" title="E-mail Comercial">
+                    <i class="fas fa-envelope text-lg"></i>
+                </a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 mt-8 pt-6 border-t border-gray-800/80 text-center text-[11px] text-gray-500">
+            &copy; 2016 - 2026 Bladetec Soluções. Todos os direitos reservados. Portfólio Piloto de Prospecção.
+        </div>
+    </footer>
+
+    <!-- SCRIPT DO SIMULADOR INTERATIVO -->
+    <script>
+        const recomendacoes = {
+            caixa: {
+                badge: "Indicação: Plano 01 ou 03 + Painel Gestão Fácil",
+                titulo: "Você precisa estancar custos ocultos e corrigir sua precificação!",
+                texto: "Quando o dinheiro entra mas não sobra, o preço de venda geralmente não está cobrindo taxas, perdas ou retiradas pessoais. Vamos calcular seu CMV/Markup exato e implantar o Painel Gestão Fácil + TáNaLista! para separar suas contas.",
+                msgZap: "Olá Bladetec! Fiz o teste no portfólio: vendo bem mas não vejo o lucro no fim do mês. Quero ajuda com precificação e controle!"
+            },
+            clientes: {
+                badge: "Indicação: Plano 02 (Aceleração & Vendas) + BladeLink",
+                titulo: "Hora de montar uma vitrine profissional e um funil no WhatsApp!",
+                texto: "Sem processo de captação, você depende apenas da sorte ou boca a boca. Vamos estruturar seus combos promocionais, montar sua Bio e QR Codes no BladeLink e entregar roteiros prontos de abordagem para fechar vendas todos os dias.",
+                msgZap: "Olá Bladetec! Fiz o teste no portfólio: preciso atrair mais clientes e vender todos os dias. Quero conhecer o Plano 02!"
+            },
+            organizacao: {
+                badge: "Indicação: Plano 03 (Gestão 360º) + Canvas Interativo",
+                titulo: "Vamos tirar a empresa da sua cabeça e criar processos claros!",
+                texto: "Você virou escravo da própria operação. Vamos preencher juntos o seu Canvas de Negócio, definir a função exata de cada colaborador e criar rotinas simples para o negócio rodar sem depender 100% de você.",
+                msgZap: "Olá Bladetec! Fiz o teste no portfólio: está tudo na minha cabeça e preciso organizar processos e equipe. Quero saber sobre o Plano 03!"
+            },
+            comecar: {
+                badge: "Indicação: Plano 01 (Diagnóstico & Destrave)",
+                titulo: "Comece do jeito certo antes de gastar seu capital!",
+                texto: "O maior erro do iniciante é investir dinheiro em estoque ou reforma sem validar o mercado. Vamos fazer o raio-x da sua região, calcular seu ponto de equilíbrio e entregar seu Plano de Ação de 90 dias.",
+                msgZap: "Olá Bladetec! Fiz o teste no portfólio: estou começando meu negócio agora e quero fazer o Plano 01 de Diagnóstico!"
+            }
+        };
+
+        function selecionarDesafio(tipo) {
+            const dados = recomendacoes[tipo];
+            if (!dados) return;
+
+            // Atualiza estilo dos botões
+            document.querySelectorAll('.desafio-btn').forEach(btn => {
+                btn.classList.remove('border-cyan-400', 'bg-bladePetrol/30');
+                btn.classList.add('border-gray-700', 'bg-gray-800');
+            });
+            const ativo = document.getElementById('btn-desafio-' + tipo);
+            if (ativo) {
+                ativo.classList.remove('border-gray-700', 'bg-gray-800');
+                ativo.classList.add('border-cyan-400', 'bg-bladePetrol/30');
+            }
+
+            // Atualiza textos
+            document.getElementById('diag-badge').innerText = dados.badge;
+            document.getElementById('diag-titulo').innerText = dados.titulo;
+            document.getElementById('diag-texto').innerText = dados.texto;
+            
+            const cta = document.getElementById('diag-cta');
+            cta.href = "https://wa.me/5521985732158?text=" + encodeURIComponent(dados.msgZap);
+        }
+    </script>
+</body>
+</html>
